@@ -1,3 +1,4 @@
 .parcel-cache
 dist
 .env
+node_modules
